@@ -1,7 +1,9 @@
 # PQC Certification Authority
 
-A lab CA for prototyping post-quantum TLS server certificates. It certifies the same server three
-ways, matching where the browser root programs are heading:
+This is a lab CA for prototyping post-quantum TLS server certificates!      
+
+
+It certifies the same server three ways, matching where the browser root programs are heading:
 
 | Hierarchy | What it is | Keys | Use |
 |---|---|---|---|
